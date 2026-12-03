@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves slug/index.html at trailing-slash URLs natively.
+# No redirect rules are needed. Add real legacy or cross-domain redirects below if one is ever required.
